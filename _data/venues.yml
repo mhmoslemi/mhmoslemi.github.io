@@ -1,28 +1,28 @@
 # _data/venue.yml
 ICML:
   label: "ICML"
-  url:   "https://icml.cc/"
-  color: "#00369f"   
+  url: "https://icml.cc/"
+  color: "#00369f"
 
 NeurIPS:
   label: "NeurIPS"
-  url:   "https://neurips.cc/"
+  url: "https://neurips.cc/"
   color: "#CC2375"
 
 SIGMOD:
   label: "SIGMOD"
-  url:   "https://2024.sigmod.org/"
+  url: "https://2024.sigmod.org/"
   color: "#95C02B"
 
 GUIDE-AI:
   label: "GUIDE-AI"
-  url:   "https://guide-ai-workshop.github.io/"
+  url: "https://guide-ai-workshop.github.io/"
   color: "#95C02B"
 
 IEEEBigData:
   label: "IEEE BigData"
-  url:   "https://bigdataieee.org/"
+  url: "https://bigdataieee.org/"
 
 "J. Data & Knowl. Eng.":
   label: "J. Data & Knowl. Eng."
-  url:   "https://www.sciencedirect.com/journal/data-and-knowledge-engineering"
+  url: "https://www.sciencedirect.com/journal/data-and-knowledge-engineering"

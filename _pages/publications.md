@@ -14,6 +14,7 @@ _styles: >
 <div class="publications">
 
 {%- for y in page.years %}
+
   <h2 class="year">{{y}}</h2>
   {% bibliography --group_by none -f {{ site.scholar.bibliography }} -q @*[year={{y}}]* %}
 {% endfor %}

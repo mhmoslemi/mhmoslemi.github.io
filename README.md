@@ -1,8 +1,6 @@
 # al-folio
 
-
 <!-- bundle exec jekyll serve   -->
-
 
 <div align="center">
 

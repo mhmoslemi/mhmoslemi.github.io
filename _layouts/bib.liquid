@@ -3,26 +3,31 @@
 <div class="row">
   {% if site.enable_publication_thumbnails %}
     <div class="col-sm-2 abbr">
-
-    {%- if entry.abbr -%}
-      {%- if site.data.venues[entry.abbr] -%}
-        {%- assign venue_style = '' -%}
-        {%- if site.data.venues[entry.abbr].color != blank -%}
-          {%- assign venue_style = site.data.venues[entry.abbr].color | prepend: 'background-color:' -%}
-        {%- endif -%}
-        {%- if entry.abbr.size > 12 -%}
-          {%- assign venue_style = venue_style | append: ';white-space:normal' -%}
-        {%- endif -%}
-        <abbr class="badge" {% if venue_style != blank %}style="{{ venue_style }}"{% endif %}>
-          {%- if site.data.venues[entry.abbr].url -%}<a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>{%- else -%}{{ entry.abbr }}{%- endif -%}
-        </abbr>
-      {% else %}
-        <abbr class="badge">{{ entry.abbr }}</abbr>
+      {%- if entry.abbr -%}
+        {%- if site.data.venues[entry.abbr] -%}
+          {%- assign venue_style = '' -%}
+          {%- if site.data.venues[entry.abbr].color != blank -%}
+            {%- assign venue_style = site.data.venues[entry.abbr].color | prepend: 'background-color:' -%}
+          {%- endif -%}
+          {%- if entry.abbr.size > 12 -%}
+            {%- assign venue_style = venue_style | append: ';white-space:normal' -%}
+          {%- endif -%}
+          <abbr
+            class="badge"
+            {% if venue_style != blank %}
+              style="{{ venue_style }}"
+            {% endif %}
+          >
+            {%- if site.data.venues[entry.abbr].url -%}
+              <a href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
+            {%- else -%}
+              {{ entry.abbr }}
+            {%- endif -%}
+          </abbr>
+        {% else %}
+          <abbr class="badge">{{ entry.abbr }}</abbr>
+        {% endif %}
       {% endif %}
-    {% endif %}
-
-
-
 
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
@@ -182,7 +187,11 @@
       {{ entry.note | strip }}
     </div>
     {%- if entry.award %}
-      <div><b><span style="color:#DF5279">{{ entry.award }}</span></b></div>
+      <div>
+        <b
+          ><span style="color:#DF5279">{{ entry.award }}</span></b
+        >
+      </div>
     {%- endif %}
 
     <!-- Links/Buttons -->
@@ -196,7 +205,9 @@
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
-      <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+      {% if entry.bibtex_show %}
+        <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+      {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
           <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
@@ -246,19 +257,27 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
-      {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id and entry.google_scholar_id != "" %}
+      {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id and entry.google_scholar_id != '' %}
         <a
           href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.data.socials.scholar_userid }}&citation_for_view={{ site.data.socials.scholar_userid }}:{{ entry.google_scholar_id }}"
           class="btn btn-sm z-depth-0"
           role="button"
           aria-label="Google Scholar citations"
-        >Cited by {% google_scholar_citations site.data.socials.scholar_userid entry.google_scholar_id %}</a>
+          >Cited by {% google_scholar_citations site.data.socials.scholar_userid entry.google_scholar_id -%}
+        </a>
       {% endif %}
     </div>
     <!-- same (empty) badge row as the reference site; it gives each entry its bottom spacing -->
     <div class="badges">
       <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right"></span>
-      <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
+      <span
+        class="__dimensions_badge_embed__"
+        data-pmid=""
+        data-hide-zero-citations="true"
+        data-style="small_rectangle"
+        data-legend="hover-right"
+        style="margin-bottom: 3px;"
+      ></span>
     </div>
 
     {% if entry.abstract %}
@@ -268,12 +287,14 @@
       </div>
     {% endif %}
 
-    <!-- Hidden bibtex block -->
-    <div class="bibtex hidden">
-      {% highlight bibtex %}
-      {{- entry.bibtex | hideCustomBibtex -}}
+    {% if entry.bibtex_show %}
+      <!-- Hidden bibtex block -->
+      <div class="bibtex hidden">
+        {% highlight bibtex %}
+        {{- entry.bibtex | hideCustomBibtex -}}
       {% endhighlight %}
-    </div>
+      </div>
+    {% endif %}
 
     {% if entry.video and site.enable_video_embedding %}
       <!-- Hidden video block -->

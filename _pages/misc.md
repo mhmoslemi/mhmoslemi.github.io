@@ -12,7 +12,7 @@ If you ride seriously, you know how frustrating shifting noise and ghost shifts 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/UkZxPIZ1ngY" frameborder="0" allowfullscreen></iframe>
 
-*(Or just upgrade to wireless electric shifting and never think about cable tension again. 🤷)*
+_(Or just upgrade to wireless electric shifting and never think about cable tension again. 🤷)_
 
 ### 🥣 Nutrition for Triathlon / Long Runs and Rides
 
@@ -23,6 +23,6 @@ Fueling well on the bike and the run is one of the biggest performance levers in
 - **Gels:** I like [Maurten](https://www.maurten.com/) gels for carbs, easy to digest at high doses.
 - **Electrolytes:** I use [Precision Fuel & Hydration](https://www.precisionfuelandhydration.com/) for electrolytes.
 
-*Disclaimer: this is just based on my own trial and error and what works for my body. Needs can vary quite a bit per individual, so test your own nutrition plan in training before race day.*
+_Disclaimer: this is just based on my own trial and error and what works for my body. Needs can vary quite a bit per individual, so test your own nutrition plan in training before race day._
 
 If you live in Montreal, [Boutique Endurance](https://www.boutiqueendurance.ca/en) is a great store for running gear and nutrition. For bike service and parts, [Cycles Régis](https://cyclesregis.com/en) is a solid option, though I don't suggest it for nutrition.
