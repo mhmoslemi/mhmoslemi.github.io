@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: 
 # PhD student in <a href='https://www.uwo.ca/index.html'>Computer Science</a> and <a href='https://www.ivey.uwo.ca/'>Ivey Business School</a> at Western University
@@ -121,15 +121,15 @@ I approach research with an engineering mindset shaped by my undergraduate train
   <!-- I am a PhD student at Western University, jointly in Computer Science (with <a href="https://scholar.google.com/citations?hl=en&user=qAZM5KcAAAAJ&view_op=list_works" target="_blank">Boyu Wang</a>) and Ivey Business School (with <a href="https://scholar.google.com/citations?user=ERQSOF8AAAAJ" target="_blank">Bissan Ghaddar</a>). My research focuses on optimization, distributionally robust optimization (DRO), and their applications in trustworthy ML and quantitative finance. I completed my M.Sc. with <a href="https://www.csd.uwo.ca/~mmilani7/" target="_blank">Mostafa Milani</a> at Western and my B.Sc. in Electrical Engineering at Sharif University of Technology. -->
 
 <p>
-ML researcher at Huawei Canada and Ph.D. student in Computer Science at Western Ontario University, supervised by <a href="https://scholar.google.com/citations?hl=en&user=qAZM5KcAAAAJ&view_op=list_works" target="_blank">Dr. Boyu Wang</a> (Vector Institute affiliate) and <a href="https://scholar.google.com/citations?user=ERQSOF8AAAAJ&hl=en" target="_blank">Dr. Bissan Ghaddar</a> (Ivey Business School).
+I am a Student Researcher at <a href="https://noahlab.com.hk/en" target="_blank">Huawei Noah’s Ark Lab</a> and a second-year Ph.D. student in Computer Science at Western University, with <a href="https://scholar.google.com/citations?hl=en&user=qAZM5KcAAAAJ&view_op=list_works" target="_blank">Dr. Boyu Wang</a> (Vector Institute affiliate) and <a href="https://scholar.google.com/citations?user=ERQSOF8AAAAJ&hl=en" target="_blank">Dr. Bissan Ghaddar</a> (Ivey Business School).
 </p>
 
 <p>
-I am currently focused on agentic AI scientific discovery. Recently worked on adversarial attacks and other trustworthy ML topics such as fairness in synthetic data generation.
+I am currently focused on LLM post-training for scientific discovery. Recently, I have also worked on data poisoning attacks and dataset distillation.
 </p>
 
 <p>
-I received my B.Sc. in Electrical Engineering from Sharif University of Technology. Outside of research, I am an IRONMAN triathlete.
+I received my B.Sc. in Electrical Engineering from <a href="https://www.sharif.edu/" target="_blank">Sharif University of Technology</a>. Outside of research, I am a triathlete, chasing a qualification slot for the IRONMAN World Championship <img src="/assets/img/kona_mdot.png" alt="IRONMAN World Championship Kona" style="height:1.35em; vertical-align:baseline; margin:-0.3em 0 0 0.15em;">.
 </p>
 
 <h2 style="font-size:1.2em; margin-top:1.5em;">Academic Service</h2>

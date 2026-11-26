@@ -7,5 +7,5 @@ related_posts: false
 published: true
 ---
 
-🏆 Awarded Western University Doctoral Excellency Scholarship (CAD 160k).
+🏆 Awarded Western University Doctoral Excellency Scholarship.
  <!-- for research excellence. -->

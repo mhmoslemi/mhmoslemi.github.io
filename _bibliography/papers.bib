@@ -49,12 +49,12 @@
 }
 
 @article{moslemi2025fairness,
-  title={Fairness in Entity Matching and Blocking (Thesis)},
+  title={Fairness in Entity Matching and Blocking},
   author={Moslemi, Mohammad Hossein},
-  year={2025},
+  year={Thesis},
   abbr ={Thesis},
   google_scholar_id={},
-  booktitle={University of Western Ontario},
+  journal={University of Western Ontario, 2025},
   slides={mohammad Final.pdf},
   abstract={Entity Matching (EM) is a key task in data integration that identifies records referring to the same real-world entity. While most research focuses on improving accuracy, fairness has received much less attention. This thesis addresses fairness in EM from two main perspectives: (1) blocking, the preprocessing step that filters candidate pairs, and (2) matching, where pairs are classified as matches or non-matches. The first part of the thesis examines fairness in blocking, a step that is often overlooked in fairness studies on EM. Blocking reduces the number of candidate pairs to improve efficiency while aiming to retain true matches. However, blocking can introduce bias if it disproportionately removes matching records from certain demographic groups. To address this issue, the thesis introduces bias measures for blocking by extending standard quality metrics to compare results across demographic groups. An evaluation of common blocking methods on standard EM benchmarks reveals clear disparities in blocking outcomes. These biases are shown to propagate to the downstream matching step, where they lead to amplified disparities in the final results. The second part of the thesis studies fairness in matching. While most existing work focuses on fairness in final match decisions, many EM systems use score-based matchers. This thesis argues that fairness should also be evaluated at the score level. To measure bias in scores, it introduces score bias, which captures disparities by comparing score distributions across demographic groups. To reduce these disparities, score calibration algorithms are proposed that adjust scores for each group while maintaining accuracy. Experiments on EM benchmarks show that matching scores often reflect disparities and that score calibration algorithms reduce these biases with minimum impact on accuracy.
 By addressing fairness in both blocking and matching, this thesis provides a deeper understanding of bias in EM and introduces practical methods to reduce it.},
@@ -62,6 +62,7 @@ By addressing fairness in both blocking and matching, this thesis provides a dee
 }
 
 
+% Hidden on the page: year 2025 is not in `years` of _pages/publications.md. Add 2025 (or Preprints) there to show it again.
 @article{moslemi2024mitigating,
   title={Reducing Biases in Record Matching through Scores Calibration},
   author={Moslemi, Mohammad Hossein and Milani, Mostafa},
@@ -70,7 +71,7 @@ By addressing fairness in both blocking and matching, this thesis provides a dee
   google_scholar_id={},
   arxiv={2411.01685},
   year={2025},
-  abbr ={Preprint},
+  abbr ={ArXiv},
   abstract={Record matching is the task of identifying records that refer to the same real-world entity across datasets. While most existing models optimize for accuracy, fairness has become an important concern due to the potential for unequal outcomes across demographic groups. 
 Prior work typically focuses on binary outcomes evaluated at fixed decision thresholds. 
 However, such evaluations can miss biases in matching scores--biases that persist across thresholds and affect downstream tasks.
@@ -79,12 +80,34 @@ Both methods are model-agnostic and require no access to model training data. Ca
 Experiments across real-world datasets and matching models confirm that Calib and C-Calib substantially reduce score bias while minimally impacting model accuracy.}
 }
 
+@article{moslemi2026mipa,
+  title={Self-Supervised Dataset Distillation via Mutual Information Maximization},
+  author={Moslemi, Mohammad Hossein and Beitollahi, Mahdi and Mei, Zhimin and Cai, Jiale and Ghaddar, Bissan and Wang, Boyu},
+  journal={arXiv preprint arXiv:2611.31225},
+  year={Preprints},
+  abbr={ArXiv},
+  google_scholar_id={},
+  arxiv={2611.31225},
+  code={https://github.com/mhmoslemi/MIPA},
+  abstract={Dataset distillation (DD) aims to compress a large dataset into a small synthetic one that remains effective for training neural networks. Despite its success in supervised learning, DD remains underexplored in self-supervised learning (SSL), where distilled data must preserve the information needed to learn representations that remain consistent across augmentations. To bridge this gap, we introduce Mutual Information Prototype Alignment (MIPA), an efficient SSL dataset distillation approach that optimizes synthetic images to preserve augmentation-invariant information. Specifically, MIPA treats synthetic images as learnable prototypes and uses a frozen encoder to assign real samples to them based on feature similarity. A synthetic dataset that preserves such augmentation invariance should yield stable prototype assignments across multiple augmented views of the same real image. MIPA encourages this by maximizing mutual information between cross-view assignments while avoiding trivial solutions in which all real samples are assigned to only a few synthetic prototypes. Evaluations on image classification benchmarks show that synthetic data generated by MIPA yield higher-quality representations than existing distillation approaches while reducing time and storage demands during distillation.}
+}
 
-
+@inproceedings{mei2026spectral,
+  title={Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting},
+  author={Mei, Zhimin and Xu, Gezheng and Moslemi, Mohammad Hossein and Fang, Ruiyi and Hosseini Dashtbayaz, Nima and Wang, Ziyan and Zhou, Jincheng and Jiang, Haolin and Tang, Song and Ling, Charles and Wang, Boyu},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2026},
+  abbr={NeurIPS},
+  award={Oral presentation (top 0.3%)},
+  selected={true},
+  google_scholar_id={},
+  pdf={https://openreview.net/pdf?id=9zd8FaFWpx},
+  abstract={Source-free domain adaptation (SFDA) adapts a pre-trained source model to an unlabeled target domain without access to source data. However, existing SFDA studies have predominantly focused on classification tasks, leaving time series forecasting (TSF), a fundamentally different problem with continuous outputs and complex temporal dependencies, largely unexplored. In this work, we identify unique characteristics and key challenges of SFDA in TSF: 1) forecasting labels correspond to future temporal segments of the same underlying signal, enabling us to split target input and construct a self-supervised learning task, thereby training an accurate short-term forecasting model to provide high-quality pseudo-labels; 2) however, such supervision remains inherently <em>local</em> rather than <em>global</em> for long-horizon source model adaptation. To fill this gap, we propose the notion of Spectral Energy Allocation (SEA) pattern, defined over a short-long signal pair. The SEA pattern provides a structured correspondence that bridges signals across different temporal horizons, enabling reliable short-horizon pseudo-labels to guide long-horizon adaptation. Extensive experiments demonstrate that our method substantially outperforms baselines across different forecasting backbones.}
+}
 
 @inproceedings{moslemi2026fairdd,
   title={Fair Dataset Distillation via Cross-Group Barycenter Alignment},
-  author={Moslemi, Mohammad Hossein and Hosseini Dashtbayaz, Nima and Mei, Zhimin and and Ghaddar, Bissan and Wang, Boyu},
+  author={Moslemi, Mohammad Hossein and Hosseini Dashtbayaz, Nima and Mei, Zhimin and Ghaddar, Bissan and Wang, Boyu},
   booktitle={International Conference on Machine Learning (ICML)},
   year={2026},
   abbr={ICML},
@@ -99,9 +122,9 @@ Experiments across real-world datasets and matching models confirm that Calib an
   title={Heterogeneity in Entity Matching: A Survey and Experimental Analysis},
   author={Moslemi, Mohammad Hossein and Mousavi, Amir and Behkamal, Behshid and Milani, Mostafa},
   year={2026},
-  abbr ={DKE},
+  abbr ={J. Data & Knowl. Eng.},
   google_scholar_id={IjCSPb-OGe4C},
-  booktitle={Data & Knowledge Engineering Journal},
+  booktitle={Data & Knowledge Engineering Journal (Elsevier)},
   url={https://www.sciencedirect.com/science/article/pii/S0169023X26000224},
   code={https://github.com/mhmoslemi/Heterogeneity_EM_Survey},
   arxiv={2508.08076},
