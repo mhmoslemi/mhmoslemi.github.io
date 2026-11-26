@@ -4,20 +4,20 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
-          description: "publicationss in reversed chronological order.",
+          title: "Publications",
+          description: "For the complete list, please see my Google Scholar Profile.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-misc",
-          title: "misc",
+          title: "Misc",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -35,8 +35,8 @@ ninja.data = [{
           section: "News",},{id: "news-paper-accepted-to-ieee-bigdata-24",
           title: '📄 Paper accepted to IEEE BigData’24!',
           description: "",
-          section: "News",},{id: "news-awarded-western-university-doctoral-excellency-scholarship-cad-160k",
-          title: '🏆 Awarded Western University Doctoral Excellency Scholarship (CAD 160k).',
+          section: "News",},{id: "news-awarded-western-university-doctoral-excellency-scholarship",
+          title: '🏆 Awarded Western University Doctoral Excellency Scholarship.',
           description: "",
           section: "News",},{id: "news-paper-accepted-to-elsevier-data-amp-amp-knowledge-engineering",
           title: '📄 Paper accepted to Elsevier Data &amp;amp;amp; Knowledge Engineering!',
