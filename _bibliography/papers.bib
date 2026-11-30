@@ -85,6 +85,18 @@ Both methods are model-agnostic and require no access to model training data. Ca
 Experiments across real-world datasets and matching models confirm that Calib and C-Calib substantially reduce score bias while minimally impacting model accuracy.}
 }
 
+@article{beitollahi2026mutual,
+  bibtex_show={true},
+  title={A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning},
+  author={Beitollahi, Mahdi and Setayesh, Mehdi and Moslemi, Mohammad Hossein and Li, Hongliang and Chen, Zhitang},
+  journal={arXiv preprint arXiv:2611.37018},
+  year={Preprints},
+  abbr={ArXiv},
+  google_scholar_id={},
+  arxiv={2611.37018},
+  abstract={Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample-wise and feature-wise contrastive learning through a common mutual information formulation to understand how to combine them. Our analysis of the feature axis reveals an additional penalty arising from the dependence and non-exchangeability of feature channels and motivates feature standardization before contrastive matching. The two objectives are complementary: the sample-wise objective distinguishes inputs, while the feature-wise objective promotes informative, non-redundant features. We prove that the mutual information captured along either axis lower-bounds the mutual information between the full embedding matrices, providing a principled basis for combining the two objectives. Our extensive experiments across image representation learning and cross-modal retrieval demonstrate that the combined objective improves over either objective alone and outperforms existing self-supervised learning methods in frozen-representation evaluations.}
+}
+
 @article{moslemi2026mipa,
   bibtex_show={true},
   title={Self-Supervised Dataset Distillation via Mutual Information Maximization},
